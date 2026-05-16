@@ -1,0 +1,543 @@
+{
+  "discos": [
+    {
+      "id": 1778896684592,
+      "titulo": "Nuestro Juramento",
+      "artista": "Julio Jaramillo con Rosalino Quintero y su conjunto",
+      "anio": 1959,
+      "formato": "LP",
+      "sello": "TK",
+      "caratula": "assets/caratulas/1778896684592_front.jpg",
+      "caratula_trasera": "assets/caratulas/1778896684592_back.jpg",
+      "color": "#3A1808"
+    },
+    {
+      "id": 1778911013580,
+      "titulo": "Julio Jaramillo Canta... / El Regreso de Julio Jaramillo",
+      "artista": "Julio Jaramillo",
+      "anio": 1963,
+      "formato": "LP",
+      "sello": "ONIX",
+      "caratula": "assets/caratulas/1778911013580_front.jpg",
+      "caratula_trasera": "",
+      "color": "#4A2A08"
+    },
+    {
+      "id": 1778949213752,
+      "titulo": "Colección de Pasillos",
+      "artista": "Julio Jaramillo",
+      "anio": 1976,
+      "formato": "LP",
+      "sello": "Orion",
+      "caratula": "assets/caratulas/1778949213752_front.jpg",
+      "caratula_trasera": "assets/caratulas/1778949213752_back.jpg",
+      "color": "#0A1A2A"
+    },
+    {
+      "titulo": "Carmita",
+      "artista": "Julio Jaramillo",
+      "anio": 1968,
+      "formato": "45",
+      "sello": "Onix",
+      "caratula": "assets/caratulas/1778951896970_front.jpg",
+      "caratula_trasera": "assets/caratulas/1778951896970_back.jpg",
+      "color": "#2A1A3A",
+      "id": 1778951896970
+    },
+    {
+      "titulo": "Limosna de un hijo",
+      "artista": "Julio Jaramillo",
+      "anio": 1970,
+      "formato": "45",
+      "sello": "Musart",
+      "caratula": "assets/caratulas/1778954248617_front.jpg",
+      "caratula_trasera": "assets/caratulas/1778954248617_back.jpg",
+      "color": "#4A2A08",
+      "id": 1778954248617
+    },
+    {
+      "id": 1778956805948,
+      "titulo": "Tesoro Mío",
+      "artista": "Julio Jaramillo",
+      "anio": "1968",
+      "formato": "LP",
+      "sello": "Discos Fuentes",
+      "caratula": "assets/caratulas/1778956805948_front.jpg",
+      "caratula_trasera": "assets/caratulas/1778956805948_back.jpg",
+      "color": "#5C3A1E"
+    }
+  ],
+  "canciones": [
+    {
+      "titulo": "Déjalos",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=rXXuOAeq7fw",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1778949984880.2576
+    },
+    {
+      "titulo": "Dos vidas",
+      "numero": 2,
+      "youtube_url": "https://www.youtube.com/watch?v=aq9zLC9HB8g",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1778949984881.7097
+    },
+    {
+      "titulo": "Que pena",
+      "numero": 3,
+      "youtube_url": "https://www.youtube.com/watch?v=TYjW_Of5AXM",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1778949984882.5867
+    },
+    {
+      "titulo": "Pasión",
+      "numero": 4,
+      "youtube_url": "https://www.youtube.com/watch?v=Ac7A1CigHek",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1778949984883.995
+    },
+    {
+      "titulo": "Mis flores negras",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/n0KMXJOscYw?si=YpjXIyZFX_hGVbyy",
+      "numero": 5,
+      "disco_id": 1778911013580,
+      "id": 1778949984884.0615
+    },
+    {
+      "titulo": "Lejano amor",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=2gzbotXlqFA",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1778949984885.1104
+    },
+    {
+      "titulo": "Guayaquileña",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/EiqHI1xgmE4?si=c-_SiSR0CI-cGoBj",
+      "numero": 7,
+      "disco_id": 1778911013580,
+      "id": 1778949984886.3167
+    },
+    {
+      "titulo": "Tu y yo",
+      "numero": 8,
+      "youtube_url": "https://www.youtube.com/watch?v=ImE5Zn6GZHs",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1778949984887.664
+    },
+    {
+      "titulo": "Juramento",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/ZTRWx9IjMCg?si=8xvi2D2Mdw9y0jXO",
+      "numero": 9,
+      "disco_id": 1778911013580,
+      "id": 1778949984888.4575
+    },
+    {
+      "titulo": "Gemidos",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=y0OSxw55UEg",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1778949984888.5103
+    },
+    {
+      "titulo": "El regreso",
+      "numero": 11,
+      "youtube_url": "https://www.youtube.com/watch?v=fzoHRq9yzbA",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1778949984889.3914
+    },
+    {
+      "titulo": "Ya no sufras",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=JXWkgAsPZZs",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1778949984890.0996
+    },
+    {
+      "titulo": "Nuestro Juramento",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=fVDed_ORGdY",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1778950096444.238
+    },
+    {
+      "titulo": "Hojas Muertas",
+      "numero": 2,
+      "youtube_url": "https://www.youtube.com/watch?v=bn3xhm7QyfI",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1778950096445.8574
+    },
+    {
+      "titulo": "Sombras",
+      "numero": 3,
+      "youtube_url": "https://www.youtube.com/watch?v=5jdRZ7Lihmw",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1778950096446.7341
+    },
+    {
+      "titulo": "Mis Flores Negras",
+      "numero": 4,
+      "youtube_url": "https://www.youtube.com/watch?v=n0KMXJOscYw",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1778950096447.1697
+    },
+    {
+      "titulo": "Tu Pálida Voz",
+      "numero": 5,
+      "youtube_url": "https://www.youtube.com/watch?v=bngANIaUXfE",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1778950096447.9255
+    },
+    {
+      "titulo": "Para Ti Madrecita",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=9dytT_x7wQU",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1778950096448.809
+    },
+    {
+      "titulo": "Flores negras",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/fPWDAriz0GE?si=-Zgv7wMPPEIXOCEJ",
+      "numero": 7,
+      "disco_id": 1778896684592,
+      "id": 1778950096449.6753
+    },
+    {
+      "titulo": "Tu y El Tiempo",
+      "numero": 8,
+      "youtube_url": "https://www.youtube.com/watch?v=A5uKrgkHzZk",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1778950096450.7466
+    },
+    {
+      "titulo": "El Mendigo",
+      "numero": 9,
+      "youtube_url": "https://www.youtube.com/watch?v=WuuBAMmiL_Q",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1778950096451.7063
+    },
+    {
+      "titulo": "Deuda",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=mSDGZwYSTfM",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1778950096452.323
+    },
+    {
+      "titulo": "Mi Ideal",
+      "numero": 11,
+      "youtube_url": "https://www.youtube.com/watch?v=fyIyuS2i6g4",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1778950096453.2598
+    },
+    {
+      "titulo": "Conociendo El Alma",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=B_GjFmsTXpc",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1778950096454.6694
+    },
+    {
+      "titulo": "Hacia el Calvario",
+      "ritmo": "Pasillo",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=yQ-5UDKsqHA",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018651.9475
+    },
+    {
+      "titulo": "Despedida",
+      "ritmo": "Pasillo",
+      "numero": 2,
+      "youtube_url": "https://youtu.be/wgXxId25uhg?si=lkMamX9M3N10KeQT",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778949213752,
+      "id": 1778951018652.005
+    },
+    {
+      "titulo": "Alma Lojana",
+      "ritmo": "Pasillo",
+      "numero": 3,
+      "youtube_url": "https://www.youtube.com/watch?v=YSuFS92k9cc",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018653.9556
+    },
+    {
+      "titulo": "Vértigo",
+      "ritmo": "Pasillo",
+      "numero": 4,
+      "youtube_url": "https://www.youtube.com/watch?v=e0Qz67uDRGg",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018654.6572
+    },
+    {
+      "titulo": "Amor sin fe",
+      "ritmo": "Pasillo",
+      "numero": 5,
+      "youtube_url": "https://www.youtube.com/watch?v=mj-wpM-P-cQ",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018654.2104
+    },
+    {
+      "titulo": "Idolatría",
+      "ritmo": "Pasillo",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=LUmlHYJA4pI",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018655.441
+    },
+    {
+      "titulo": "Aquellos ojos",
+      "ritmo": "Pasillo",
+      "numero": 7,
+      "youtube_url": "https://www.youtube.com/watch?v=B00smm4G_N8",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018656.8801
+    },
+    {
+      "titulo": "Si tu no vuelves",
+      "ritmo": "Pasillo",
+      "numero": 8,
+      "youtube_url": "https://youtu.be/sjmDqurHwTM?si=4Y7Zx6vkp9fy-w2f",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778949213752,
+      "id": 1778951018656.3357
+    },
+    {
+      "titulo": "A veces he pensado",
+      "ritmo": "Pasillo",
+      "numero": 9,
+      "youtube_url": "https://www.youtube.com/watch?v=jbzU6IUvj2s",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018657.68
+    },
+    {
+      "titulo": "Endechas",
+      "ritmo": "Pasillo",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=niCGodvw8mg",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018657.0342
+    },
+    {
+      "titulo": "Lamento",
+      "ritmo": "Pasillo",
+      "numero": 11,
+      "youtube_url": "https://www.youtube.com/watch?v=yK0YFsbRQgs",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018658.0586
+    },
+    {
+      "titulo": "Horas de pasión",
+      "ritmo": "Pasillo",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=Ehh8k7JCeC0",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018658.5664
+    },
+    {
+      "titulo": "Carmita",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/x26_j-xoVeY?si=30XgkZhuHLHBk2mU",
+      "numero": 1,
+      "disco_id": 1778951896970,
+      "id": 1778951896972.0024
+    },
+    {
+      "titulo": "El regreso",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/4gnjycHN0DA?si=gF6wXqBYA7W8xsOZ",
+      "numero": 2,
+      "disco_id": 1778951896970,
+      "id": 1778951896972.5938
+    },
+    {
+      "titulo": "Limosna de un hijo",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/PuaTBhwigcU?si=VDDvlV8Oo-qq-gIN",
+      "numero": 1,
+      "disco_id": 1778954248617,
+      "id": 1778954248622.1116
+    },
+    {
+      "titulo": "Que Dios me libre",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/SB4XZsXk8Fs?si=JioujYjj36egtJyE",
+      "numero": 2,
+      "disco_id": 1778954248617,
+      "id": 1778954248623.9458
+    },
+    {
+      "titulo": "Por Que eres asi",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/OWz2GC6hqAI?si=5UAd-_ktnMIvInHu",
+      "numero": 3,
+      "disco_id": 1778954248617,
+      "id": 1778954248623.8384
+    },
+    {
+      "titulo": "El Pintor",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/ohBgrFV9Nps?si=G51AAYgCizpgSize",
+      "numero": 4,
+      "disco_id": 1778954248617,
+      "id": 1778954248624.7917
+    },
+    {
+      "titulo": "Rumor de Llanto",
+      "ritmo": "Bolero",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=Q7DOA-7AYLo",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805954
+    },
+    {
+      "titulo": "No Te Olvidaré",
+      "ritmo": "Vals",
+      "numero": 2,
+      "youtube_url": "https://www.youtube.com/watch?v=TZ3N6ayBEzc",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805955
+    },
+    {
+      "titulo": "Llorar para Qué",
+      "ritmo": "Bolero Ranchero",
+      "numero": 3,
+      "youtube_url": "https://youtu.be/DJikUVRMcQw?si=DiRtdxJscOqCc9iL",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778956805948,
+      "id": 1778956805956
+    },
+    {
+      "titulo": "Por Qué Lloran Tus Ojos",
+      "ritmo": "Pasillo",
+      "numero": 4,
+      "youtube_url": "https://youtu.be/aYEWyBRgl8I?si=bHRJszRctnenFPKA",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778956805948,
+      "id": 1778956805957
+    },
+    {
+      "titulo": "Zapatito Vacío",
+      "ritmo": "Vals",
+      "numero": 5,
+      "youtube_url": "https://youtu.be/DEnbpeR4SR0?si=Ytw0L_VKTfw-4nnj",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778956805948,
+      "id": 1778956805958
+    },
+    {
+      "titulo": "Homicidio Fustrado",
+      "ritmo": "Bolero",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=VjB2cOZIWdk",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805959
+    },
+    {
+      "titulo": "Tesoro Mío",
+      "ritmo": "Bolero",
+      "numero": 7,
+      "youtube_url": "https://youtu.be/h2baUaM87Sc?si=YowMDzDHcnCgTKP3",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778956805948,
+      "id": 1778956805960
+    },
+    {
+      "titulo": "Te Puedes Ir",
+      "ritmo": "Vals",
+      "numero": 8,
+      "youtube_url": "https://www.youtube.com/watch?v=VmQsBhTVODg",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805961
+    },
+    {
+      "titulo": "Mis Tinieblas",
+      "ritmo": "Bolero",
+      "numero": 9,
+      "youtube_url": "https://www.youtube.com/watch?v=wjeomWK6mRU",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805962
+    },
+    {
+      "titulo": "Quiero",
+      "ritmo": "Bolero",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=a6hXyTn4cBg",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805963
+    },
+    {
+      "titulo": "Soledad",
+      "ritmo": "Bolero",
+      "numero": 11,
+      "youtube_url": "https://www.youtube.com/watch?v=2J8AUP1ET1M",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805964
+    },
+    {
+      "titulo": "Merceditas",
+      "ritmo": "Vals",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=ycGKh-CbfiI",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805965
+    },
+    {
+      "titulo": "Noche de Reyes",
+      "ritmo": "Bolero",
+      "numero": 13,
+      "youtube_url": "https://www.youtube.com/watch?v=e0mPM8MRUxY",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805966
+    }
+  ]
+}
