@@ -1,0 +1,1355 @@
+{
+  "discos": [
+    {
+      "id": 1778896684592,
+      "titulo": "Nuestro Juramento",
+      "artista": "Julio Jaramillo con Rosalino Quintero y su conjunto",
+      "anio": 1959,
+      "formato": "LP",
+      "sello": "TK",
+      "caratula": "assets/caratulas/1778896684592_front.jpg",
+      "caratula_trasera": "assets/caratulas/1778896684592_back.jpg",
+      "color": "#5C3A1E"
+    },
+    {
+      "id": 1778911013580,
+      "titulo": "Julio Jaramillo Canta... / El Regreso de Julio Jaramillo",
+      "artista": "Julio Jaramillo",
+      "anio": 1963,
+      "formato": "LP",
+      "sello": "ONIX",
+      "caratula": "assets/caratulas/1778911013580_front.jpg",
+      "caratula_trasera": "assets/caratulas/1778911013580_back.jpg",
+      "color": "#5C3A1E"
+    },
+    {
+      "id": 1778949213752,
+      "titulo": "Colección de Pasillos",
+      "artista": "Julio Jaramillo",
+      "anio": 1976,
+      "formato": "LP",
+      "sello": "Orion",
+      "caratula": "assets/caratulas/1778949213752_front.jpg",
+      "caratula_trasera": "assets/caratulas/1778949213752_back.jpg",
+      "color": "#0A1A2A"
+    },
+    {
+      "titulo": "Carmita",
+      "artista": "Julio Jaramillo",
+      "anio": 1968,
+      "formato": "45",
+      "sello": "Onix",
+      "caratula": "assets/caratulas/1778951896970_front.jpg",
+      "caratula_trasera": "assets/caratulas/1778951896970_back.jpg",
+      "color": "#3A2810",
+      "id": 1778951896970
+    },
+    {
+      "titulo": "Limosna de un hijo",
+      "artista": "Julio Jaramillo",
+      "anio": 1970,
+      "formato": "45",
+      "sello": "Musart",
+      "caratula": "assets/caratulas/1778954248617_front.jpg",
+      "caratula_trasera": "assets/caratulas/1778954248617_back.jpg",
+      "color": "#2A1A3A",
+      "id": 1778954248617
+    },
+    {
+      "id": 1778956805948,
+      "titulo": "Tesoro Mío",
+      "artista": "Julio Jaramillo",
+      "anio": "1968",
+      "formato": "LP",
+      "sello": "Discos Fuentes",
+      "caratula": "assets/caratulas/1778956805948_front.jpg",
+      "caratula_trasera": "assets/caratulas/1778956805948_back.jpg",
+      "color": "#5C3A1E"
+    },
+    {
+      "titulo": "Simón el cantor",
+      "artista": "Julio Jaramillo",
+      "anio": 1974,
+      "formato": "45",
+      "sello": "Orfeon",
+      "caratula": "assets/caratulas/1779054004091_front.jpg",
+      "caratula_trasera": "assets/caratulas/1779054004091_back.jpg",
+      "color": "#12122A",
+      "id": 1779054004091
+    },
+    {
+      "id": 1779056858803,
+      "titulo": "Exitos de Julio Jaramillo",
+      "artista": "Julio Jaramillo",
+      "anio": 1976,
+      "formato": "LP",
+      "sello": "DCM (Discos y Cartuchos de Mexico)",
+      "caratula": "assets/caratulas/1779056858803_front.jpg",
+      "caratula_trasera": "assets/caratulas/1779056858803_back.jpg",
+      "color": "#1A1A2E"
+    },
+    {
+      "id": 1779059692961,
+      "titulo": "Botecito de Vela",
+      "artista": "Julio Jaramillo",
+      "anio": 1958,
+      "formato": "LP",
+      "sello": "Peerless",
+      "caratula": "assets/caratulas/1779059692961_front.jpg",
+      "caratula_trasera": "assets/caratulas/1779059692961_back.jpg",
+      "color": "#12122A"
+    },
+    {
+      "id": 1779157387712,
+      "titulo": "El Sentimental de America Vol. 2",
+      "artista": "Julio Jaramillo",
+      "anio": 1970,
+      "formato": "LP",
+      "sello": "Onix",
+      "caratula": "assets/caratulas/1779157387712_front.jpg",
+      "caratula_trasera": "assets/caratulas/1779157387712_back.jpg",
+      "color": "#1A1A2E"
+    },
+    {
+      "titulo": "Pobre mi madre querida",
+      "artista": "Julio Jaramillo",
+      "anio": 1954,
+      "formato": "45",
+      "sello": "Condor",
+      "caratula": "assets/caratulas/1779230354344_front.jpg",
+      "caratula_trasera": "assets/caratulas/1779230354344_back.jpg",
+      "color": "#5C3A1E",
+      "id": 1779230354344
+    },
+    {
+      "id": 1779240062530,
+      "titulo": "Julio Jaramillo",
+      "artista": "Julio Jaramillo",
+      "anio": 1977,
+      "formato": "LP",
+      "sello": "TECA Records",
+      "caratula": "assets/caratulas/1779240062530_front.jpg",
+      "caratula_trasera": "assets/caratulas/1779240062530_back.jpg",
+      "color": "#3A1808"
+    },
+    {
+      "id": 1779503435073,
+      "titulo": "Siempre Romantico",
+      "artista": "Julio Jaramillo",
+      "anio": 1970,
+      "formato": "LP",
+      "sello": "Onix",
+      "caratula": "assets/caratulas/1779503435073_front.png",
+      "caratula_trasera": "assets/caratulas/1779503435073_back.png",
+      "color": "#12122A"
+    },
+    {
+      "id": 1779507579938,
+      "titulo": "El Nuevo Estilo de Julio Jaramillo",
+      "artista": "Julio Jaramillo",
+      "anio": 1965,
+      "formato": "LP",
+      "sello": "Riney",
+      "caratula": "assets/caratulas/1779507579938_front.jpeg",
+      "caratula_trasera": "assets/caratulas/1779507579938_back.jpeg",
+      "color": "#1A1A2E"
+    }
+  ],
+  "canciones": [
+    {
+      "titulo": "Hacia el Calvario",
+      "ritmo": "Pasillo",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=yQ-5UDKsqHA",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018651.9475,
+      "letra": "Señor, mientras tus plantas nazarenas\nSuben hacia la cumbre del calvario\nYo también, cabizbajo y solitario\nVoy subiendo a la cumbre de mis penas\nTú, para redimir los pecadores\nCargaste con la cruz, mártir divino\nY yo, por un capricho del destino\nCargando voy la cruz de mis dolores\nSiquiera en tu agonía silenciosa\nTienes, oh, Sin Igual, Crucificado\nUna dulce mujer cerca, a tu lado\nLa Inmaculada Madre Dolorosa\nYo, que perdí desde que estaba niño\nMi santa madre, que tan buena era\nContéstame, maestro, cuando muera\n¿Quién cerrará mis ojos con cariño?"
+    },
+    {
+      "titulo": "Despedida",
+      "ritmo": "Pasillo",
+      "numero": 2,
+      "youtube_url": "https://youtu.be/wgXxId25uhg?si=lkMamX9M3N10KeQT",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778949213752,
+      "id": 1778951018652.005,
+      "letra": "Por tu culpa y por mi mala suerte\nvengo a darte mi eterna despedida,\npresiento que las olas de la muerte\nme bañan en las playas de mi vida.\nPuede salvarme tu amor y se detiene\nirresistible mi suerte compasión.\nTe perdono porque sé muy bien que tienes\nuna piedra en vez de corazón.\nMe engañaste como se engaña a un niño\ny juegas a tu gusto con mi amor;\nte burlas de mí, de mi cariño\ny me sumes en las noches de dolor.\nPero todo se paga en esta vida\ny si tu olvido hoy me hace llorar,\ncuando sientas del desamor la herida\ntú también tendrás que sollozar."
+    },
+    {
+      "titulo": "Alma Lojana",
+      "ritmo": "Pasillo",
+      "numero": 3,
+      "youtube_url": "https://www.youtube.com/watch?v=YSuFS92k9cc",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018653.9556,
+      "letra": "A orillas del Zamora, tan bellas\nDe verdes saucedales, tranquilas\nCampiñas de mi tierra, risueña\nCasita de mis padres, mi amor\nTristezas del recuerdo, me matan\nCasita de mis padres, mi amor\n\nA orillas del Zamora\nComo te añora mi corazón\nA orilla del Zamora\nComo te añora mi corazón\n\nSino cruel\nHoy en extraños lares\nSobre en los mares de la aflicción\nSino cruel\nEntre las densas olas\nBogando a solas va mi dolor\nOh, dolor\n\n¿En dónde está la madre\nLa buena anciana, toda dulzor?\nOh, dolor\n\n¿En dónde está el encanto\nDe aquel primero ferviente amor?\n\nCuando retornes\nLlorando decepciones\nEn pos de un seno\nEn donde sollozar\nTal vez la muerte\n\nTodo lo haya acabado\nSeres extraños\nMi Loja habitarán\nsolo el Zamora\nConmigo llorará"
+    },
+    {
+      "titulo": "Vértigo",
+      "ritmo": "Pasillo",
+      "numero": 4,
+      "youtube_url": "https://www.youtube.com/watch?v=e0Qz67uDRGg",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018654.6572,
+      "letra": "Nuevamente, Señor, \nla misma pena \nenvuelve mi dolor con persistencia, \nes una siempre viva compañera\nen esta sin razón de mi existencia.\n\nA una hermosa mujer, \ndulce y morena, \nque en su mirada juega la inocencia, \nque es su boca un jardín en primavera,\nsu alma un perfume, \nsu espíritu una esencia.\n\nLa ofrendé \ncomo un néctar de azucena mi amor fragante, \nen toda su excelencia no pudo comprenderme, \nfue quimera forjada en el crisol de mi vehemencia.\n\nNo pudo penetrarse en mis anhelos, \nmenos juntarse a mi melancolía;\ny, cansado, Señor, de mis empeños, \nretorné a la misma pena mía.\n\n"
+    },
+    {
+      "titulo": "Amor sin fe",
+      "ritmo": "Pasillo",
+      "numero": 5,
+      "youtube_url": "https://www.youtube.com/watch?v=mj-wpM-P-cQ",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018654.2104,
+      "letra": "Ancio tu cariño, \ncomo ilusión primera, \ntenerte entre mis brazos, \nser tuyo solo tuyo.\nAmarte ciegamente \ncon el alma, \ncon la vida, con amor.\nMe diste un gran amor sin fe \ny luego me olvidaste al fin.\nCamino en el silencio tu amor, \npensando en tu cariño lloro, \ndónde están tus promesas, \ntus lágrimas de amor.\nSírvame copas llenas que me mata el dolor\nSírvame copas llenas que me mata el dolor.\n\nAncio tu cariño, \ncomo ilusión primera, \ntenerte entre mis brazos, \nser tuyo solo tuyo.\nAmarte ciegamente \ncon el alma, \ncon la vida, con amor.\nMe diste un gran amor sin fe \ny luego me olvidaste al fin.\nCamino en el silencio tu amor, \npensando en tu cariño lloro, \ndónde están tus promesas, \ntus lágrimas de amor.\nSírvame copas llenas que me mata el dolor.\nSírvame copas llenas que me mata el dolor."
+    },
+    {
+      "titulo": "Idolatría",
+      "ritmo": "Pasillo",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=LUmlHYJA4pI",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018655.441,
+      "letra": "A veces he querido arrancarte del pecho\nLa verdad, no he podido; pues, me falta valor\nA veces, en mis locos momentos de tristeza\nHe querido decirte el más grande secreto\nQue hace tiempo lo llevo dentro del corazón\nHe querido decirte el más grande secreto\nQue hace tiempo lo llevo dentro del corazón\nA veces he querido arrancarte del pecho\nLa verdad, no he podido; pues, me falta valor\nA veces, en mis locos momentos de tristeza\nHe querido decirte el más grande secreto\nQue hace tiempo lo llevo dentro del corazón\nHe querido decirte el más grande secreto\nQue hace tiempo lo llevo dentro del corazón\nNo tengo yo la culpa de adorarte en silencio\nY no habrá fuerza humana que te separe de mi querer\nYo nací para darte, si es posible, la vida\nPorque tú representas la razón de mi ser\nYo nací para darte, si es posible, la vida\nPorque tú representas la razón de mi ser\nYo nací para darte, si es posible, la vida\nPorque tú representas la razón de mi ser\nYo nací para darte, si es posible, la vida\nPorque tú representas la razón de mi ser"
+    },
+    {
+      "titulo": "Aquellos ojos",
+      "ritmo": "Pasillo",
+      "numero": 7,
+      "youtube_url": "https://www.youtube.com/watch?v=B00smm4G_N8",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018656.8801,
+      "letra": "Pensar que aquellos ojos han podido\nConvertir mi existencia en un martirio\nPensar y, sin embargo, ese es mi sino\nUna tortura cruel y un cruel delirio\nPensar y, sin embargo, ese es mi sino\nUna tortura cruel y un cruel delirio\nY, la verdad, que adoro aquellos ojos\nSu límpido mirar y su ternura\nPor ellos se han calmado mis enojos\nY se han trocado en luz mis amarguras\nPor ellos se han calmado mis enojos\nY se han trocado en luz mis amarguras\nPero cómo luchar contra el destino\nQue impide unir nuestras dos vidas\nPor eso he de seguir por mi camino\nSangrando el corazón por mil heridas\nPor eso he de seguir por mi camino\nSangrando el corazón por mil heridas\n"
+    },
+    {
+      "titulo": "Si tu no vuelves",
+      "ritmo": "Pasillo",
+      "numero": 8,
+      "youtube_url": "https://youtu.be/sjmDqurHwTM?si=4Y7Zx6vkp9fy-w2f",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778949213752,
+      "id": 1778951018656.3357,
+      "letra": "No sé por qué no vienes tú, \na darme tu aliento,\nNo sé por qué destrozas \nmis ilusiones,\nSi mi alma anidando esta \nun gran cariño,\nQue por tus juramentos \nde amor eterno  vive esperando.\n\nY mi alma enamorada, \nse sentirá muy triste,\nMis noches eran frías, \nmarchitaran las rosas,\nY el riachuelo aquel \nno seguirá su curso,\nNo seguirá su curso, \nalma de mi alma, \nsi tú no vuelves.\n\nY mi alma enamorada, \nse sentirá muy triste,\nMis noches eran frías, \nmarchitaran las rosas,\nY el riachuelo aquel \nno seguirá su curso,\nNo seguirá su curso, \nalma de mi alma, \nsi tú no vuelves.\nNo seguirá su curso, \nalma de mi alma, \nsi tú no vuelves.\n\n"
+    },
+    {
+      "titulo": "A veces he pensado",
+      "ritmo": "Pasillo",
+      "numero": 9,
+      "youtube_url": "https://www.youtube.com/watch?v=jbzU6IUvj2s",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018657.68,
+      "letra": "A veces he pensado \nen el amor inmenso\nque mi alma se sorprende \ncon fe y resignación\n\nA veces he pensado \nque en ti ya no hay memoria\nque solo desengaños \ntienes para mí\nque solo desengaños \ntienes para mí\n\nA veces he pensado  \nen el amor inmenso\nque mi alma se sorprende \ncon fe y resignación\n\nA veces he pensado \nque en ti ya no hay memoria\nque solo desengaños \ntienes para mí\nque solo desengaños \ntienes para mí\n\nNo importa que no me ames \nni me tengas cariño\nMás tarde arrepentida \ntu amor me buscará\nEntonces será tarde \nno existirá consuelo\npues solo desengaños \nhallarás en mí\npues solo desengaños \nhallarás en mí.....\n\n\n\n"
+    },
+    {
+      "titulo": "Endechas",
+      "ritmo": "Pasillo",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=niCGodvw8mg",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018657.0342,
+      "letra": "Para cantarte, vida,el ensueño de mi mente,\ntraigo aquí estas endechas\nembriagadas de pasión.\nPara que sepas, amada,\nlo que mi alma por ti siente,\nvengo a ti con este enfermo corazón.\nYo no sé si este cariño\nque se oculta aquí en mi pecho,\ndejará que, ya deshecho,\nponga fin a mi vivir.\nPero creo que tus nobles\nsentimientos quitarán\nesta duda que hoy me mata\ny arrebata mi existir\nesta duda que hoy me mata\ny arrebata mi existir"
+    },
+    {
+      "titulo": "Lamento",
+      "ritmo": "Pasillo",
+      "numero": 11,
+      "youtube_url": "https://www.youtube.com/watch?v=yK0YFsbRQgs",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018658.0586,
+      "letra": "¿Cómo quieres rendir mil corazones?\nAl sol resplandor de tu mirad\nMal tratas al pasar mis ilusiones\nComo quien dice nada es tu crueldad\nCuantas veces ha sido tu morada\nTestigo nocturnal de mi canción\nY me han visto las frías madrugadas\nSangrando mi dolor en tu balcón\n\nCompas y vasco almísticas doncellas\nEn esta inmensidad de mi dolor\nHan llorado las pálidas estrellas\nEn las mañanas plenas de fulgor\nNo has visto cruel morir sobre las flores\nLas lágrimas vertidas por mi amor\n\nCompas y vasco almísticas doncellas\nEn esta inmensidad de mi dolor\nHan llorado las pálidas estrellas\nEn las mañanas plenas de fulgor\nNo has visto cruel morir sobre las flores\nLas lágrimas vertidas por mi amor...\n\n"
+    },
+    {
+      "titulo": "Horas de pasión",
+      "ritmo": "Pasillo",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=Ehh8k7JCeC0",
+      "duracion": "",
+      "disco_id": 1778949213752,
+      "id": 1778951018658.5664,
+      "letra": "Oh, tú, mi lirio blanco, mi virgen poderosa,\na quien adoro ciego con férvida pasion,\ncuando te miro y te hablo, mujer la más hermosa,\nno sé que aliento mágico me quema el corazón.\nPerdóname, te amo, ningún ser de la tierra\npodrá adorarte tanto como te adoro yo,\nesta pasión sagrada que mi existir encierra\nal conocerte, oh virgen, en mi alma despertó.\nPerdona, yo me aduermo soñando en tu hermosura,\ndespierto y me enajena tu mágico esplendor,\na tí se acerca el alma como la linfa pura\nse acerca a la ribera para besar la flor.\nAmor es el que llena las horas de mi vida\nel que mi ser transforma en culto de pasión\nel que en mi pecho deja tu imagen bendecida\nel que hace de tu nombre mi canto y mi oración"
+    },
+    {
+      "titulo": "Rumor de Llanto",
+      "ritmo": "Bolero",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=Q7DOA-7AYLo",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805954
+    },
+    {
+      "titulo": "No Te Olvidaré",
+      "ritmo": "Vals",
+      "numero": 2,
+      "youtube_url": "https://www.youtube.com/watch?v=TZ3N6ayBEzc",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805955
+    },
+    {
+      "titulo": "Llorar para Qué",
+      "ritmo": "Bolero Ranchero",
+      "numero": 3,
+      "youtube_url": "https://youtu.be/DJikUVRMcQw?si=DiRtdxJscOqCc9iL",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778956805948,
+      "id": 1778956805956
+    },
+    {
+      "titulo": "Por Qué Lloran Tus Ojos",
+      "ritmo": "Pasillo",
+      "numero": 4,
+      "youtube_url": "https://youtu.be/aYEWyBRgl8I?si=bHRJszRctnenFPKA",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778956805948,
+      "id": 1778956805957
+    },
+    {
+      "titulo": "Zapatito Vacío",
+      "ritmo": "Vals",
+      "numero": 5,
+      "youtube_url": "https://youtu.be/DEnbpeR4SR0?si=Ytw0L_VKTfw-4nnj",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778956805948,
+      "id": 1778956805958
+    },
+    {
+      "titulo": "Homicidio Fustrado",
+      "ritmo": "Bolero",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=VjB2cOZIWdk",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805959
+    },
+    {
+      "titulo": "Tesoro Mío",
+      "ritmo": "Bolero",
+      "numero": 7,
+      "youtube_url": "https://youtu.be/h2baUaM87Sc?si=YowMDzDHcnCgTKP3",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1778956805948,
+      "id": 1778956805960
+    },
+    {
+      "titulo": "Te Puedes Ir",
+      "ritmo": "Vals",
+      "numero": 8,
+      "youtube_url": "https://www.youtube.com/watch?v=VmQsBhTVODg",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805961
+    },
+    {
+      "titulo": "Mis Tinieblas",
+      "ritmo": "Bolero",
+      "numero": 9,
+      "youtube_url": "https://www.youtube.com/watch?v=wjeomWK6mRU",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805962
+    },
+    {
+      "titulo": "Quiero",
+      "ritmo": "Bolero",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=a6hXyTn4cBg",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805963
+    },
+    {
+      "titulo": "Soledad",
+      "ritmo": "Bolero",
+      "numero": 11,
+      "youtube_url": "https://www.youtube.com/watch?v=2J8AUP1ET1M",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805964
+    },
+    {
+      "titulo": "Merceditas",
+      "ritmo": "Vals",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=ycGKh-CbfiI",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805965
+    },
+    {
+      "titulo": "Noche de Reyes",
+      "ritmo": "Bolero",
+      "numero": 13,
+      "youtube_url": "https://www.youtube.com/watch?v=e0mPM8MRUxY",
+      "duracion": "",
+      "disco_id": 1778956805948,
+      "id": 1778956805966
+    },
+    {
+      "titulo": "Pobre mi madre querida",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/4WOFkJQOkxU?si=VQd_U1hppTY35q-d",
+      "numero": 1,
+      "ritmo": "Habanera",
+      "disco_id": 1779230354344,
+      "id": 1779231355340.5715
+    },
+    {
+      "titulo": "Mi corazón",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/CsRCbmBQUDU?si=yB6t7UlVHF3tfZYs",
+      "numero": 2,
+      "disco_id": 1779230354344,
+      "id": 1779231355341.872,
+      "ritmo": "Pasillo"
+    },
+    {
+      "titulo": "Nuestro Juramento",
+      "ritmo": "Bolero",
+      "numero": 1,
+      "youtube_url": "https://youtu.be/Fc19Mekj5dY?si=bRDGZsPV0HcjGhwf",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779240062530,
+      "id": 1779240257042.541
+    },
+    {
+      "titulo": "Fatalidad",
+      "ritmo": "Vals",
+      "numero": 2,
+      "youtube_url": "https://youtu.be/TXiom7iAmdk?si=yCDT3PPRRaJn8la8",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779240062530,
+      "id": 1779240257043.9136
+    },
+    {
+      "titulo": "Amor Incomparable",
+      "ritmo": "Bolero",
+      "numero": 3,
+      "youtube_url": "https://youtu.be/oLbGvx9YWxI?si=DpK8KUHz6J6AHnIa",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779240062530,
+      "id": 1779240257044.3994
+    },
+    {
+      "titulo": "Te Quiero Mas",
+      "ritmo": "Bolero",
+      "numero": 4,
+      "youtube_url": "https://youtu.be/ITTgaLFOOeE?si=QmZSlWmLL4TzhB0t",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779240062530,
+      "id": 1779240257045.079
+    },
+    {
+      "titulo": "Estamos Iguales",
+      "ritmo": "Bolero",
+      "numero": 5,
+      "youtube_url": "https://youtu.be/mfeW953hE5E?si=NW-kug1Uy4xgJDbq",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779240062530,
+      "id": 1779240257046.5894
+    },
+    {
+      "titulo": "Amar y Vivir",
+      "ritmo": "Bolero",
+      "numero": 6,
+      "youtube_url": "https://youtu.be/hEQ-W4-KZ5I?si=PAq7er3-I9SOKGhh",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779240062530,
+      "id": 1779240257047.7256
+    },
+    {
+      "titulo": "Alma Mia",
+      "ritmo": "Vals",
+      "numero": 7,
+      "youtube_url": "https://youtu.be/RVrb4mztWpw?si=llJeEjnbgW9tU1Xv",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779240062530,
+      "id": 1779240257050.1204
+    },
+    {
+      "titulo": "Devuelveme el Corazon",
+      "ritmo": "Bolero",
+      "numero": 8,
+      "youtube_url": "https://youtu.be/ehWsOH6nvW8?si=gwhJI-rb7H65Hi4g",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779240062530,
+      "id": 1779240257052.367
+    },
+    {
+      "titulo": "Sombras",
+      "ritmo": "Pasillo",
+      "numero": 9,
+      "youtube_url": "https://youtu.be/cRLy-FQ4Ms0?si=P4EFpRbxZRzxBaEr",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779240062530,
+      "id": 1779240257053.6902
+    },
+    {
+      "titulo": "Odio en la Sangre",
+      "ritmo": "Bolero",
+      "numero": 10,
+      "youtube_url": "https://youtu.be/16r0X1graZc?si=ZnE1qCUmBAion8ab",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779240062530,
+      "id": 1779240257054.4255
+    },
+    {
+      "titulo": "Nuestro Juramento",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=fVDed_ORGdY",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1779504105819.3633,
+      "ritmo": "Bolero"
+    },
+    {
+      "titulo": "Hojas Muertas",
+      "numero": 2,
+      "youtube_url": "https://www.youtube.com/watch?v=bn3xhm7QyfI",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1779504105822.7866,
+      "ritmo": "Bolero"
+    },
+    {
+      "titulo": "Sombras",
+      "numero": 3,
+      "youtube_url": "https://www.youtube.com/watch?v=5jdRZ7Lihmw",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1779504105823.0054,
+      "ritmo": "Pasillo"
+    },
+    {
+      "titulo": "Mis Flores Negras",
+      "numero": 4,
+      "youtube_url": "https://www.youtube.com/watch?v=n0KMXJOscYw",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1779504105823.815,
+      "ritmo": "Pasillo"
+    },
+    {
+      "titulo": "Tu Pálida Voz",
+      "numero": 5,
+      "youtube_url": "https://www.youtube.com/watch?v=bngANIaUXfE",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1779504105824.038,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Para Ti Madrecita",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=9dytT_x7wQU",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1779504105825.3586,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Flores negras",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/pOH4GaKN8Sg?si=MwxSN2-QCuEt0ZbJ",
+      "numero": 7,
+      "disco_id": 1778896684592,
+      "id": 1779504105826.2905,
+      "ritmo": "Bolero"
+    },
+    {
+      "titulo": "Tu y El Tiempo",
+      "numero": 8,
+      "youtube_url": "https://www.youtube.com/watch?v=A5uKrgkHzZk",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1779504105826.084,
+      "ritmo": "Balada"
+    },
+    {
+      "titulo": "El Mendigo",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/Avk_LSD6IiQ?si=jGtA3RbBFMaAnOgN",
+      "numero": 9,
+      "ritmo": "Pasacalle",
+      "disco_id": 1778896684592,
+      "id": 1779504105827.4255
+    },
+    {
+      "titulo": "Deuda",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=mSDGZwYSTfM",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1779504105828.7915,
+      "ritmo": "Bolero"
+    },
+    {
+      "titulo": "Mi Ideal",
+      "numero": 11,
+      "youtube_url": "https://www.youtube.com/watch?v=fyIyuS2i6g4",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1779504105829.6216,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Conociendo El Alma",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=B_GjFmsTXpc",
+      "duracion": "",
+      "disco_id": 1778896684592,
+      "id": 1779504105830.1343,
+      "ritmo": "Bolero"
+    },
+    {
+      "titulo": "Déjalos",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=rXXuOAeq7fw",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1779504542154.3792,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Dos vidas",
+      "numero": 2,
+      "youtube_url": "https://www.youtube.com/watch?v=aq9zLC9HB8g",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1779504542155.259,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Que pena",
+      "numero": 3,
+      "youtube_url": "https://www.youtube.com/watch?v=TYjW_Of5AXM",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1779504542157.264,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Pasión",
+      "numero": 4,
+      "youtube_url": "https://www.youtube.com/watch?v=Ac7A1CigHek",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1779504542158.05,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Mis flores negras",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/n0KMXJOscYw?si=YpjXIyZFX_hGVbyy",
+      "numero": 5,
+      "disco_id": 1778911013580,
+      "id": 1779504542159.4233,
+      "ritmo": "Pasillo"
+    },
+    {
+      "titulo": "Lejano amor",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=2gzbotXlqFA",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1779504542159.6062,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Guayaquileña",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/EiqHI1xgmE4?si=c-_SiSR0CI-cGoBj",
+      "numero": 7,
+      "disco_id": 1778911013580,
+      "id": 1779504542160.548,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Tu y yo",
+      "numero": 8,
+      "youtube_url": "https://www.youtube.com/watch?v=ImE5Zn6GZHs",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1779504542161.3403,
+      "ritmo": "Pasillo"
+    },
+    {
+      "titulo": "Juramento",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/ZTRWx9IjMCg?si=8xvi2D2Mdw9y0jXO",
+      "numero": 9,
+      "disco_id": 1778911013580,
+      "id": 1779504542162.2358,
+      "ritmo": "Pasillo"
+    },
+    {
+      "titulo": "Gemidos",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=y0OSxw55UEg",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1779504542162.684,
+      "ritmo": "Pasillo"
+    },
+    {
+      "titulo": "El regreso",
+      "numero": 11,
+      "youtube_url": "https://www.youtube.com/watch?v=fzoHRq9yzbA",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1779504542163.4434,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Ya no sufras",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=JXWkgAsPZZs",
+      "duracion": "",
+      "disco_id": 1778911013580,
+      "id": 1779504542164.8171,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Carmita",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/x26_j-xoVeY?si=30XgkZhuHLHBk2mU",
+      "numero": 1,
+      "disco_id": 1778951896970,
+      "id": 1779504577787.763,
+      "ritmo": "Pasillo"
+    },
+    {
+      "titulo": "El regreso",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/4gnjycHN0DA?si=gF6wXqBYA7W8xsOZ",
+      "numero": 2,
+      "disco_id": 1778951896970,
+      "id": 1779504577787.669,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Limosna de un hijo",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/PuaTBhwigcU?si=VDDvlV8Oo-qq-gIN",
+      "numero": 1,
+      "disco_id": 1778954248617,
+      "id": 1779504637071.799,
+      "ritmo": "Bolero"
+    },
+    {
+      "titulo": "Que Dios me libre",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/SB4XZsXk8Fs?si=JioujYjj36egtJyE",
+      "numero": 2,
+      "disco_id": 1778954248617,
+      "id": 1779504637072.1099,
+      "ritmo": "Bolero"
+    },
+    {
+      "titulo": "Por Que eres asi",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/OWz2GC6hqAI?si=5UAd-_ktnMIvInHu",
+      "numero": 3,
+      "disco_id": 1778954248617,
+      "id": 1779504637074.9136,
+      "ritmo": "Bolero"
+    },
+    {
+      "titulo": "El Pintor",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/ohBgrFV9Nps?si=G51AAYgCizpgSize",
+      "numero": 4,
+      "disco_id": 1778954248617,
+      "id": 1779504637074.4617,
+      "ritmo": "Bolero"
+    },
+    {
+      "titulo": "Simon el cantor",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/XjEPU1NV5x4?si=Mf81OBbyrRickPcO",
+      "numero": 1,
+      "disco_id": 1779054004091,
+      "id": 1779504695821.7063,
+      "ritmo": "Bolero"
+    },
+    {
+      "titulo": "Hoy he vuelto al lugar donde te amaba",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/fj3MeJqDDCc?si=txE5hPxpzSeQrVEd",
+      "numero": 2,
+      "disco_id": 1779054004091,
+      "id": 1779504695823.4048,
+      "ritmo": "Vals"
+    },
+    {
+      "titulo": "Vagabundo",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/_J814iX-ows?si=l3qJkpPyePBMplVa",
+      "numero": 3,
+      "disco_id": 1779054004091,
+      "id": 1779504695824.111,
+      "ritmo": "Bolero"
+    },
+    {
+      "titulo": "Camino sin final",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/r-jMy3jcbB4?si=F1Dw6taTOmcEqpT3",
+      "numero": 4,
+      "disco_id": 1779054004091,
+      "id": 1779504695824.7324,
+      "ritmo": "Balada"
+    },
+    {
+      "titulo": "Cenizas",
+      "ritmo": "Bolero",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=yjPHEQZUK4A",
+      "duracion": "",
+      "disco_id": 1779056858803,
+      "id": 1779504835220.223
+    },
+    {
+      "titulo": "Lágrimas de amor",
+      "duracion": "",
+      "youtube_url": "https://youtu.be/8TUxakyKhDE?si=nr4QAGneOlvZv59Q",
+      "numero": 2,
+      "disco_id": 1779056858803,
+      "id": 1779504835221.1792,
+      "ritmo": "Bolero ranchero"
+    },
+    {
+      "titulo": "Alcohol",
+      "ritmo": "Bolero",
+      "numero": 3,
+      "youtube_url": "https://www.youtube.com/watch?v=wp1f4bxk1eE",
+      "duracion": "",
+      "disco_id": 1779056858803,
+      "id": 1779504835222.5686
+    },
+    {
+      "titulo": "Alma Mia",
+      "ritmo": "Vals",
+      "numero": 4,
+      "youtube_url": "https://www.youtube.com/watch?v=ggYIUfOTirQ",
+      "duracion": "",
+      "disco_id": 1779056858803,
+      "id": 1779504835223.1167
+    },
+    {
+      "titulo": "Miente el Viento",
+      "ritmo": "Bolero",
+      "numero": 5,
+      "youtube_url": "https://www.youtube.com/watch?v=qm3ay3WOuLA",
+      "duracion": "",
+      "disco_id": 1779056858803,
+      "id": 1779504835225.24
+    },
+    {
+      "titulo": "Cama Vacia",
+      "ritmo": "Bolero",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=_-ziCTyHtIo",
+      "duracion": "",
+      "disco_id": 1779056858803,
+      "id": 1779504835225.6921
+    },
+    {
+      "titulo": "Nuestro Juramento",
+      "ritmo": "Bolero",
+      "numero": 7,
+      "youtube_url": "https://www.youtube.com/watch?v=sPStjGfwC9k",
+      "duracion": "",
+      "disco_id": 1779056858803,
+      "id": 1779504835226.0176
+    },
+    {
+      "titulo": "Amiga Rockola",
+      "ritmo": "Bolero",
+      "numero": 8,
+      "youtube_url": "https://www.youtube.com/watch?v=t-Cv0yRrLDs",
+      "duracion": "",
+      "disco_id": 1779056858803,
+      "id": 1779504835227.4336
+    },
+    {
+      "titulo": "Fatalidad",
+      "ritmo": "Vals",
+      "numero": 9,
+      "youtube_url": "https://www.youtube.com/watch?v=wptHm5hn-to",
+      "duracion": "",
+      "disco_id": 1779056858803,
+      "id": 1779504835228.5073
+    },
+    {
+      "titulo": "Miedo de Hablarte",
+      "ritmo": "Bolero",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=FWPvudqpVzs",
+      "duracion": "",
+      "disco_id": 1779056858803,
+      "id": 1779504835228.5593
+    },
+    {
+      "titulo": "Cobardia",
+      "ritmo": "Bolero",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=8xertPx0gPM",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091849.9922
+    },
+    {
+      "titulo": "San Juan de Puerto Rico",
+      "ritmo": "Bolero",
+      "numero": 2,
+      "youtube_url": "https://www.youtube.com/watch?v=sHDQQ0l7jjs",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091850.312
+    },
+    {
+      "titulo": "Un Sueño y Nada Mas",
+      "ritmo": "Bolero",
+      "numero": 3,
+      "youtube_url": "https://www.youtube.com/watch?v=0DhmyJ0gMFI",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091852.1396
+    },
+    {
+      "titulo": "Rencor",
+      "ritmo": "Bolero",
+      "numero": 4,
+      "youtube_url": "https://www.youtube.com/watch?v=uxeLheXleQ0",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091853.9446
+    },
+    {
+      "titulo": "Tormento",
+      "ritmo": "Bolero",
+      "numero": 5,
+      "youtube_url": "https://www.youtube.com/watch?v=Ec7Jv4sauHw",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091853.0767
+    },
+    {
+      "titulo": "Brindis a Caracas",
+      "ritmo": "Vals",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=4BSZX9unv0M",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091854.8674
+    },
+    {
+      "titulo": "Sin Lagrimas",
+      "ritmo": "Bolero",
+      "numero": 7,
+      "youtube_url": "https://www.youtube.com/watch?v=VODD9xjtiHk",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091855.8445
+    },
+    {
+      "titulo": "Tortura",
+      "ritmo": "Bolero",
+      "numero": 8,
+      "youtube_url": "https://www.youtube.com/watch?v=dC-8jUP_y8U",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091855.6123
+    },
+    {
+      "titulo": "El Gran Amor",
+      "ritmo": "Bolero",
+      "numero": 9,
+      "youtube_url": "https://www.youtube.com/watch?v=uBfDREyTFEY",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091856.3967
+    },
+    {
+      "titulo": "Hoy Que Te Vi",
+      "ritmo": "Bolero",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=b9WaO3QjsoM",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091857.368
+    },
+    {
+      "titulo": "La Volvi a Encontrar",
+      "ritmo": "Bolero",
+      "numero": 11,
+      "youtube_url": "https://www.youtube.com/watch?v=NhV_mSBAcTc",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091857.5671
+    },
+    {
+      "titulo": "Como un Puñal",
+      "ritmo": "Bolero",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=0bjGO4Q2ZBs",
+      "duracion": "",
+      "disco_id": 1779503435073,
+      "id": 1779505091858.7314
+    },
+    {
+      "titulo": "No La Llames",
+      "ritmo": "Vals",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=4kmfjDoji14",
+      "duracion": "",
+      "disco_id": 1779157387712,
+      "id": 1779505478112.9443
+    },
+    {
+      "titulo": "Noches de Hungría",
+      "ritmo": "Polka",
+      "numero": 2,
+      "youtube_url": "https://www.youtube.com/watch?v=6zFPag0eH58",
+      "duracion": "",
+      "disco_id": 1779157387712,
+      "id": 1779505478113.5962
+    },
+    {
+      "titulo": "Solamente Amor",
+      "ritmo": "Bolero",
+      "numero": 3,
+      "youtube_url": "https://www.youtube.com/watch?v=268R1kML0YA",
+      "duracion": "",
+      "disco_id": 1779157387712,
+      "id": 1779505478114.964
+    },
+    {
+      "titulo": "Madre Querida",
+      "ritmo": "Vals",
+      "numero": 4,
+      "youtube_url": "https://youtu.be/OF2fGH29EB4?si=-16s5cLmAj90IdiG",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779157387712,
+      "id": 1779505478114.7202
+    },
+    {
+      "titulo": "Sonia",
+      "ritmo": "Polka",
+      "numero": 5,
+      "youtube_url": "https://youtu.be/QXsHXfkaMj0?si=VjVq0Qo9ltvBecld",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779157387712,
+      "id": 1779505478115.1614
+    },
+    {
+      "titulo": "Qué Te Importa Que Te Quiera",
+      "ritmo": "Bolero",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=464NdTDKp1k",
+      "duracion": "",
+      "disco_id": 1779157387712,
+      "id": 1779505478116.9272
+    },
+    {
+      "titulo": "Puñadito de Sal",
+      "ritmo": "Pasodoble",
+      "numero": 7,
+      "youtube_url": "https://www.youtube.com/watch?v=T0LcKl5OS1Q",
+      "duracion": "",
+      "disco_id": 1779157387712,
+      "id": 1779505478116.7102
+    },
+    {
+      "titulo": "Amor en Budapest",
+      "ritmo": "Polka",
+      "numero": 8,
+      "youtube_url": "https://www.youtube.com/watch?v=i9UxOaARQX0",
+      "duracion": "",
+      "disco_id": 1779157387712,
+      "id": 1779505478117.8484
+    },
+    {
+      "titulo": "La Panadera",
+      "ritmo": "Pasillo",
+      "numero": 9,
+      "youtube_url": "https://www.youtube.com/watch?v=ZiutltSnvEo",
+      "duracion": "",
+      "disco_id": 1779157387712,
+      "id": 1779505478118.6575
+    },
+    {
+      "titulo": "Me cuentan Tus Amigas",
+      "ritmo": "Vals",
+      "numero": 10,
+      "eliminada": false,
+      "youtube_url": "https://youtu.be/ZWG8c6lYS6Y?si=iZa2pkDo08s1tE5x",
+      "disco_id": 1779157387712,
+      "id": 1779505478119.054
+    },
+    {
+      "titulo": "Amor de Madre",
+      "ritmo": "Vals",
+      "numero": 11,
+      "youtube_url": "https://youtu.be/24WR4ddQprM?si=EHq28XxLQHSWETH6",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779157387712,
+      "id": 1779505478120.726
+    },
+    {
+      "titulo": "El Cañonazo",
+      "ritmo": "Vals",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=kqfkn1ahaXw",
+      "duracion": "",
+      "disco_id": 1779157387712,
+      "id": 1779505478120.956
+    },
+    {
+      "titulo": "Ave Sin Rumbo",
+      "ritmo": "Bolero",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=88WeBl2-Cs4",
+      "duracion": "",
+      "disco_id": 1779507579938,
+      "id": 1779507891154.4165
+    },
+    {
+      "titulo": "Buen Dia Tristeza",
+      "ritmo": "Bolero",
+      "numero": 2,
+      "youtube_url": "https://www.youtube.com/watch?v=GtnDW1GPUys",
+      "duracion": "",
+      "disco_id": 1779507579938,
+      "id": 1779507891155.485
+    },
+    {
+      "titulo": "No Se Lo Digas",
+      "ritmo": "Bolero",
+      "numero": 3,
+      "youtube_url": "https://youtu.be/Nv_0DFJg44Y?si=mYRdlbdAXnI9j_WQ",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779507579938,
+      "id": 1779507891156.5085
+    },
+    {
+      "titulo": "Sin Palabras",
+      "ritmo": "Bolero",
+      "numero": 4,
+      "youtube_url": "https://www.youtube.com/watch?v=2AwQmvZd_hU",
+      "duracion": "",
+      "disco_id": 1779507579938,
+      "id": 1779507891157.0295
+    },
+    {
+      "titulo": "Mi Error",
+      "ritmo": "Bolero",
+      "numero": 5,
+      "youtube_url": "https://www.youtube.com/watch?v=rwY6cZoJhrw",
+      "duracion": "",
+      "disco_id": 1779507579938,
+      "id": 1779507891158.1443
+    },
+    {
+      "titulo": "Afuera Llovia",
+      "ritmo": "Balada",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=1hxXBu7HNA8",
+      "duracion": "",
+      "disco_id": 1779507579938,
+      "id": 1779507891158.655
+    },
+    {
+      "titulo": "Bolero Nupcial",
+      "ritmo": "Bolero",
+      "numero": 7,
+      "youtube_url": "https://www.youtube.com/watch?v=hbW-hxlDzls",
+      "duracion": "",
+      "disco_id": 1779507579938,
+      "id": 1779507891159.0083
+    },
+    {
+      "titulo": "Fuiste Mala",
+      "ritmo": "Bolero",
+      "numero": 8,
+      "youtube_url": "https://www.youtube.com/watch?v=y8FslJd3U8M",
+      "duracion": "",
+      "disco_id": 1779507579938,
+      "id": 1779507891160.132
+    },
+    {
+      "titulo": "Marcados",
+      "ritmo": "Bolero",
+      "numero": 9,
+      "youtube_url": "https://www.youtube.com/watch?v=tcVnzD96Oks",
+      "duracion": "",
+      "disco_id": 1779507579938,
+      "id": 1779507891161.7637
+    },
+    {
+      "titulo": "Rayito de Luz",
+      "ritmo": "Twist",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=z-X2lvbZ4bo",
+      "duracion": "",
+      "disco_id": 1779507579938,
+      "id": 1779507891161.1228
+    },
+    {
+      "titulo": "Rosa de Abril",
+      "ritmo": "Balada",
+      "numero": 11,
+      "youtube_url": "https://www.youtube.com/watch?v=YdxW8MTeqSc",
+      "duracion": "",
+      "disco_id": 1779507579938,
+      "id": 1779507891162.8254
+    },
+    {
+      "titulo": "Barco Sin Puerto",
+      "ritmo": "Bolero",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=h_A-tbcg-20",
+      "duracion": "",
+      "disco_id": 1779507579938,
+      "id": 1779507891163.9336
+    },
+    {
+      "titulo": "Si Tu Volvieras",
+      "ritmo": "Bolero",
+      "numero": 1,
+      "youtube_url": "https://www.youtube.com/watch?v=79WX0_WgsxM",
+      "duracion": "",
+      "disco_id": 1779059692961,
+      "id": 1779724596573.9302
+    },
+    {
+      "titulo": "Deseo",
+      "ritmo": "Bolero",
+      "numero": 2,
+      "youtube_url": "https://www.youtube.com/watch?v=ZhzaEUWQW3g",
+      "duracion": "",
+      "disco_id": 1779059692961,
+      "id": 1779724596576.2695
+    },
+    {
+      "titulo": "Dicha Rumor y Alegria",
+      "ritmo": "Bolero",
+      "numero": 3,
+      "youtube_url": "https://www.youtube.com/watch?v=_vFAxhjytLQ",
+      "duracion": "",
+      "disco_id": 1779059692961,
+      "id": 1779724596577.7136
+    },
+    {
+      "titulo": "Suplica",
+      "ritmo": "Bolero",
+      "numero": 4,
+      "youtube_url": "https://www.youtube.com/watch?v=ITPXhtAFnU4",
+      "duracion": "",
+      "disco_id": 1779059692961,
+      "id": 1779724596577.9937
+    },
+    {
+      "titulo": "Naufragio",
+      "ritmo": "Bolero",
+      "numero": 5,
+      "youtube_url": "https://www.youtube.com/watch?v=VJRo_SZnYGc",
+      "duracion": "",
+      "disco_id": 1779059692961,
+      "id": 1779724596578.4824
+    },
+    {
+      "titulo": "Soledad",
+      "ritmo": "Bolero",
+      "numero": 6,
+      "youtube_url": "https://www.youtube.com/watch?v=2J8AUP1ET1M",
+      "duracion": "",
+      "disco_id": 1779059692961,
+      "id": 1779724596581.1028
+    },
+    {
+      "titulo": "Arpia",
+      "ritmo": "Bolero",
+      "numero": 7,
+      "youtube_url": "https://www.youtube.com/watch?v=fTxGEC7JCLY",
+      "duracion": "",
+      "disco_id": 1779059692961,
+      "id": 1779724596581.0974
+    },
+    {
+      "titulo": "El Amor de Ayer",
+      "ritmo": "Vals",
+      "numero": 8,
+      "youtube_url": "https://youtu.be/9TtTgb7nkGI?si=yA8UkL93Die5qyNL",
+      "duracion": "",
+      "eliminada": false,
+      "disco_id": 1779059692961,
+      "id": 1779724596582.5454
+    },
+    {
+      "titulo": "Botecito de Vela",
+      "ritmo": "Guajira",
+      "numero": 9,
+      "youtube_url": "https://www.youtube.com/watch?v=Kh1w2-2XbxA",
+      "duracion": "",
+      "disco_id": 1779059692961,
+      "id": 1779724596584.1282,
+      "letra": "EN UN BOTE DE VELA ALA MAR ME TIRO\nQUE ME LLEVE EL VIENTO MUY LEJOS CONTIGO\nEN UN BOTE DE VELA SIN MARCHA Y COMPAS\nRUMBO A NO SE DONDE QUIERO NAUFRAGAR\nEN UNA DE ESAS ISLAS MUY LEJOS DE AQUI\nDONDE TU Y YO SOLOS PODAMOS VIVIR\nEN UN BOTE DE VELA A LA MAR ME TIRO\nQUE ME LLEVE EL VIENTO MUY LEJOS CONTIGO\nEN UN BOTE DE VELA SIN MARCHA Y COMPAS\nRUMBO A NO SE DONDE QUIERO NAUFRAGAR\n.......................................(REPETIR 2 VECES LA CANCION)\n(FINAL)...\nEN UN BOTE DE VELA A LA MAR ME TIRO\nQUE ME LLEVE EL VIENTO MUY LEJOS CONTIGO\nEN UN BOTE DE VELA SIN MARCHA Y COMPAS\nRUMBO A NO SE DONDE QUIERO NAUFRAGAR\nQUIERO NAUFRAGAAAAAAAR............"
+    },
+    {
+      "titulo": "No Te Vayas Corazon",
+      "ritmo": "Bolero",
+      "numero": 10,
+      "youtube_url": "https://www.youtube.com/watch?v=UvReDtCvh-0",
+      "duracion": "",
+      "disco_id": 1779059692961,
+      "id": 1779724596585.974
+    },
+    {
+      "titulo": "En Mi Delirio",
+      "ritmo": "Bolero",
+      "numero": 11,
+      "youtube_url": "https://www.youtube.com/watch?v=hO07tdv40NQ",
+      "duracion": "",
+      "disco_id": 1779059692961,
+      "id": 1779724596585.2031
+    },
+    {
+      "titulo": "Por el Bien de los Dos",
+      "ritmo": "Bolero",
+      "numero": 12,
+      "youtube_url": "https://www.youtube.com/watch?v=QMUZxuy-9C0",
+      "duracion": "",
+      "disco_id": 1779059692961,
+      "id": 1779724596586.9673
+    }
+  ]
+}
